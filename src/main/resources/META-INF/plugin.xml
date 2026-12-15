@@ -21,10 +21,8 @@
 
     <change-notes><![CDATA[
         <ul>
-            <li>Run contest actions in the background and show failures in an EJavdge error dialog.</li>
-            <li>Use Probed Submit to run samples before submitting the original source.</li>
-            <li>Download Local Test files to the solution's Sources Root and run local checks from there.</li>
-            <li>Update the EJavdge dependency to v1.0.2.</li>
+            <li>Add experimental HTTPS support for ejudge servers on port 443 by updating EJavdge to v1.0.3-https-preview.1.</li>
+            <li>Connections to other ports use HTTP.</li>
         </ul>
     ]]></change-notes>
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1-https-preview.1] - 2026-12-15
+
+### Added
+- Experimental HTTPS support for ejudge servers on port `443` through the
+  EJavdge dependency update to `v1.0.3-https-preview.1`. Connections to other
+  ports use HTTP.
+
 ## [1.1.0] - 2026-11-21
 
 ### Added
