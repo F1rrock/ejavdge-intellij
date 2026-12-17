@@ -6,11 +6,13 @@ EJavdge позволяет открыть условие задачи из ejudg
 
 Понадобятся IntelliJ IDEA **2023.3 или новее**, JDK для запуска решений и учётная запись ejudge. Используйте версию Java, указанную преподавателем. Для локальной проверки команда `java` должна быть доступна в `PATH`. В терминале можно проверить её командой `java -version`.
 
-1. Откройте **Settings → Plugins → Marketplace** и найдите **EJavdge**.
-2. Нажмите **Install** или **Update**. Если IntelliJ IDEA предложит перезапустить IDE, перезапустите её.
-3. Проверьте версию плагина на вкладке **Installed**.
+**EJavdge 1.2.0** уже доступен в стабильном канале JetBrains Marketplace. [Страница версии](https://plugins.jetbrains.com/plugin/34759-ejavdge/versions/stable/1238056)
 
-Если в Marketplace пока доступна более ранняя версия, скачайте [ZIP версии 1.2.0](https://github.com/F1rrock/ejavdge-intellij/releases/download/v1.2.0/EJavdge-Intellij-1.2.0.zip). В **Settings → Plugins** откройте меню с шестерёнкой, выберите **Install Plugin from Disk** и укажите ZIP целиком. [Установка плагинов в IntelliJ IDEA](https://www.jetbrains.com/help/idea/managing-plugins.html#install_plugin_from_disk)
+1. Откройте **Settings → Plugins → Marketplace**, найдите **EJavdge** и нажмите **Install**. Если плагин уже установлен, откройте **Installed → EJavdge** и нажмите **Update**.
+2. Если IntelliJ IDEA предложит перезапуск, перезапустите IDE.
+3. Проверьте, что на вкладке **Installed** указана версия **1.2.0**.
+
+**Запасной вариант.** Скачайте [ZIP версии 1.2.0](https://github.com/F1rrock/ejavdge-intellij/releases/download/v1.2.0/EJavdge-Intellij-1.2.0.zip). В **Settings → Plugins** откройте меню с шестерёнкой, выберите **Install Plugin from Disk** и укажите ZIP целиком. [Установка плагинов в IntelliJ IDEA](https://www.jetbrains.com/help/idea/managing-plugins.html#install_plugin_from_disk)
 
 ## 2. Подключитесь к контесту
 
@@ -34,6 +36,8 @@ EJavdge позволяет открыть условие задачи из ejudg
 Запустите **Available Problems**, чтобы проверить подключение и увидеть короткие имена задач. **Already Solved** покажет задачи, уже решённые с вашей учётной записи.
 
 ## 3. Подготовьте файл решения
+
+Формат файла решения описан в условии задачи.
 
 Поместите Java-файл в папку исходников проекта. Обычно это `src` или `src/main/java`. Для обычного Java-проекта, в котором папка ещё не отмечена, щёлкните по ней правой кнопкой в окне **Project** и выберите **Mark Directory as → Sources Root**. [Настройка папок проекта в IntelliJ IDEA](https://www.jetbrains.com/help/idea/content-roots.html#configure-folders-in-the-project-tool-window)
 
@@ -60,8 +64,6 @@ EJavdge позволяет открыть условие задачи из ejudg
 ![Диагностика Local Probe в окне EJavdge с блоками given, expected и actual](screenshots/StudentGuideLocalProbe.png)
 
 На скриншоте программа получила `3`. В `expected` три строки с `0`, в `actual` три строки с `1`. Проверьте вычисление, порядок строк и лишний отладочный вывод, затем снова запустите **Local Probe**.
-
-Если задача предоставляет шаблон `HeaderOfA.java` или `FooterOfA.java`, плагин автоматически добавляет доступные части при локальном запуске. Они могут содержать метод `main`. Формат самого решения берите из условия задачи.
 
 **Local Probe** проверяет примеры из условия. Полную проверку выполняет ejudge после отправки.
 
@@ -117,4 +119,4 @@ public class Main {
 - [EJavdge в JetBrains Marketplace](https://plugins.jetbrains.com/plugin/34759-ejavdge/)
 - [Релиз плагина EJavdge 1.2.0](https://github.com/F1rrock/ejavdge-intellij/releases/tag/v1.2.0)
 - [Документация плагина](https://github.com/F1rrock/ejavdge-intellij/blob/v1.2.0/README.md)
-- [Документация EJavdge о комментариях к решению и шаблонах задач](https://github.com/F1rrock/ejavdge/blob/v1.0.3/README.md#solution-markers)
+- [Документация EJavdge о комментариях к решению](https://github.com/F1rrock/ejavdge/blob/v1.0.3/README.md#solution-markers)
