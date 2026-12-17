@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.2.0] - 2026-12-17
+
+### Added
+
+- Open contest actions from the **EJavdge** dropdown next to the project selector in the new UI.
+- **Local Probe** and **Probed Submit** show the given input, expected output, and actual output on the first sample mismatch.
+
+### Changed
+
+- The toolbar menu uses the ejudge logo at standard and Retina resolutions. The **EJavdge** console has a terminal icon for light and dark themes.
+- Updated the EJavdge dependency to `v1.0.3`, which includes experimental HTTPS support on port `443`.
+
 ## [1.1.0] - 2026-11-21
 
 ### Added

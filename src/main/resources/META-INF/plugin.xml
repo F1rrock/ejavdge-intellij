@@ -19,11 +19,10 @@
 
     <change-notes><![CDATA[
         <ul>
-            <li>Add an EJavdge dropdown menu to the main toolbar.</li>
-            <li>Run contest actions in the background and show failures in an EJavdge error dialog.</li>
-            <li>Use Probed Submit to run samples before submitting the original source.</li>
-            <li>Download Local Test files to the solution's Sources Root and run local checks from there.</li>
-            <li>Update the EJavdge dependency to v1.0.2.</li>
+            <li>Open contest actions from the EJavdge dropdown next to the project selector in the new UI.</li>
+            <li>Distinguish the EJavdge console by its terminal icon in light and dark themes.</li>
+            <li>See the given input, expected output, and actual output on the first sample mismatch in Local Probe and Probed Submit.</li>
+            <li>Update the EJavdge dependency to v1.0.3, which includes experimental HTTPS support on port 443.</li>
         </ul>
     ]]></change-notes>
 

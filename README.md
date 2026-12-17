@@ -59,7 +59,9 @@ menu. Contest actions run in the background. Output is displayed in the
    sample tests. The result is printed in the **EJavdge** tool window.
    If the problem provides attachments such as `HeaderOfA.java` or
    `FooterOfA.java`, the probe adds them to the source for local execution.
-   **Probed Submit** still sends the original file to ejudge.
+   On the first sample mismatch, the error dialog shows the given input,
+   expected output, and actual output. **Probed Submit** sends the original
+   file to ejudge after all samples pass.
 
 ### Submit a solution
 Pick the action that matches how much feedback you want:
@@ -91,7 +93,7 @@ On macOS or Linux:
 
 The installable ZIP archive is written to `build/distributions/`.
 
-The plugin depends on `com.github.F1rrock:ejavdge:v1.0.2`, published to JitPack.
+The plugin depends on `com.github.F1rrock:ejavdge:v1.0.3`, published to JitPack.
 The dependency is resolved automatically on first build.
 
 ## Installation
@@ -119,17 +121,12 @@ Open **Settings > Tools > EJavdge** and configure the connection:
 
 Click **Apply** and **OK** to save. Connection settings are shared across all
 projects. The password is stored separately using IntelliJ IDEA's Password Safe.
+For experimental HTTPS support, set **Port** to `443`.
 
 ## Toolbar
 
-To add the EJavdge actions to the main toolbar:
-
-1. Open the gear menu and select **Customize Toolbar**.
-2. Choose a position and click **Add**.
-3. Choose **Plugins > EJavdge**, select an icon, and click **OK**.
-4. Click **Apply** and **OK** to save.
-
-![EJavdge icon on the main toolbar](docs/screenshots/Toolbar.png)
+In the new UI, click the ejudge logo next to the project selector to open the
+contest actions. The terminal icon with the **EJ** badge opens the output window.
 
 ## Usage
 
