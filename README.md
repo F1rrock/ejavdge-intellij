@@ -5,6 +5,8 @@ An IntelliJ IDEA plugin for working with ejudge contests. It integrates the
 download Local Test files, test Java solutions locally, and submit the selected
 source file.
 
+[Руководство для студентов на русском](docs/student-guide-ru.md)
+
 ![EJavdge in action: open the Tools menu, run a local probe, see the result](docs/screenshots/EjavdgeRoutine.gif)
 
 ## Requirements
