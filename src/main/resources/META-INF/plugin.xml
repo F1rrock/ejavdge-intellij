@@ -5,9 +5,7 @@
     <name>EJavdge</name>
     <vendor>EJavdge</vendor>
 
-    <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
-         Simple HTML elements (text formatting, paragraphs, and lists) can be added inside of <![CDATA[ ]]> tag.
-         Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-description -->
+    <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager. -->
     <description><![CDATA[
         <p>Work with ejudge contests directly from IntelliJ IDEA.</p>
         <ul>
@@ -21,6 +19,7 @@
 
     <change-notes><![CDATA[
         <ul>
+            <li>Add an EJavdge dropdown menu to the main toolbar.</li>
             <li>Run contest actions in the background and show failures in an EJavdge error dialog.</li>
             <li>Use Probed Submit to run samples before submitting the original source.</li>
             <li>Download Local Test files to the solution's Sources Root and run local checks from there.</li>
@@ -28,76 +27,102 @@
         </ul>
     ]]></change-notes>
 
-    <!-- Product and plugin compatibility requirements.
-         Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
+    <!-- Product and plugin compatibility requirements. -->
     <depends>com.intellij.modules.platform</depends>
 
-    <!-- Extension points defined by the plugin.
-         Read more: https://plugins.jetbrains.com/docs/intellij/plugin-extension-points.html -->
+    <!-- Extension points defined by the plugin. -->
     <extensions defaultExtensionNs="com.intellij">
         <applicationConfigurable
                 parentId="tools"
                 instance="org.ejavdge.settings.EjSettings"
                 displayName="EJavdge"/>
+
         <applicationService
                 serviceImplementation="org.ejavdge.settings.EjState"/>
+
         <toolWindow
                 id="EJavdge"
                 anchor="bottom"
-                icon="/icons/logo.png"
+                icon="/icons/ej-terminal.svg"
                 factoryClass="org.ejavdge.widget.EjToolWindow"/>
     </extensions>
+
     <actions>
         <group
                 id="EJavdge"
                 text="EJavdge"
+                description="Open EJavdge contest actions"
                 popup="true"
                 icon="/icons/logo.png">
+            <override-text place="MainToolbar" text="EJavdge Actions"/>
+
+            <!-- Tools menu -->
             <add-to-group
                     group-id="ToolsMenu"
                     anchor="last"/>
+
+            <!-- Main toolbar (New UI) -->
             <add-to-group
-                    group-id="MainToolBar"
-                    anchor="last"/>
+                    group-id="MainToolbarLeft"
+                    anchor="after"
+                    relative-to-action="main.toolbar.Project"/>
+
             <action
                     id="EJavdge.AvailableProblems"
                     class="org.ejavdge.action.ActOfAvailableProblems"
                     text="Available Problems"
                     description="Show available problem names for the current contest"/>
-            <action id="EJavdge.AlreadySolved"
+
+            <action
+                    id="EJavdge.AlreadySolved"
                     class="org.ejavdge.action.ActOfSolvedProblems"
                     text="Already Solved"
                     description="Show already solved problem names for the current contest"/>
+
             <action
                     id="EJavdge.ProblemDescription"
                     class="org.ejavdge.action.ActOfProblemDescription"
                     text="Problem Description"
                     description="Show description of current problem"/>
-            <action id="EJavdge.LocalTestFilesDownload"
+
+            <action
+                    id="EJavdge.LocalTestFilesDownload"
                     class="org.ejavdge.action.ActOfLocalTestFilesDownload"
                     text="Download Local Test Files"
                     description="Download the current problem's Local Test files"/>
-            <action id="EJavdge.LocalProbe"
+
+            <action
+                    id="EJavdge.LocalProbe"
                     class="org.ejavdge.action.ActOfLocalProbe"
                     text="Local Probe"
                     description="Perform local testing of solution"/>
-            <action id="EJavdge.LastReport"
+
+            <action
+                    id="EJavdge.LastReport"
                     class="org.ejavdge.action.ActOfLastReport"
                     text="Last Report"
                     description="Read the latest run's report, falling back to run information when the report is unavailable."/>
-            <action id="EJavdge.SilentSubmit"
+
+            <action
+                    id="EJavdge.SilentSubmit"
                     class="org.ejavdge.action.ActOfSilentSubmit"
                     text="Silent Submit"
                     description="Submit current file as solution"/>
-            <action id="EJavdge.SubmitWithNotification"
+
+            <action
+                    id="EJavdge.SubmitWithNotification"
                     class="org.ejavdge.action.ActOfSubmitWithNotification"
                     text="Submit With Notification"
                     description="Submit current file as solution and send a notification when report is available"/>
-            <action id="EJavdge.ReportedSubmit"
+
+            <action
+                    id="EJavdge.ReportedSubmit"
                     class="org.ejavdge.action.ActOfReportedSubmit"
                     text="Reported Submit"
                     description="Submit current file as solution and display the resulting report"/>
-            <action id="EJavdge.ProbedSubmit"
+
+            <action
+                    id="EJavdge.ProbedSubmit"
                     class="org.ejavdge.action.ActOfProbedSubmit"
                     text="Probed Submit"
                     description="Probe current file against local examples, then submit it as solution and display the resulting report"/>
