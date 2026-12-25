@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.2.1] - 2026-12-25
+
+### Fixed
+
+- Local Probe and Probed Submit accept Windows CRLF line endings in program output when comparing against contest examples.
+
+### Changed
+
+- Update the EJavdge dependency to `v1.0.4`.
+- Add a [Russian student guide](https://github.com/F1rrock/ejavdge-intellij/blob/v1.2.1/docs/student-guide-ru.md) for installing the plugin and working with contests.
+
 ## [1.2.0] - 2026-12-17
 
 ### Added

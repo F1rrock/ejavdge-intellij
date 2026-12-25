@@ -19,10 +19,8 @@
 
     <change-notes><![CDATA[
         <ul>
-            <li>Open contest actions from the EJavdge dropdown next to the project selector in the new UI.</li>
-            <li>Distinguish the EJavdge console by its terminal icon in light and dark themes.</li>
-            <li>See the given input, expected output, and actual output on the first sample mismatch in Local Probe and Probed Submit.</li>
-            <li>Update the EJavdge dependency to v1.0.3, which includes experimental HTTPS support on port 443.</li>
+            <li>Fix false sample mismatches on Windows caused by CRLF line endings in Local Probe and Probed Submit.</li>
+            <li>Update the EJavdge dependency to v1.0.4.</li>
         </ul>
     ]]></change-notes>
 

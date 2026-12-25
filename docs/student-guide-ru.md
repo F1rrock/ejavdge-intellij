@@ -1,18 +1,18 @@
 # EJavdge в IntelliJ IDEA. Руководство для студентов
 
-EJavdge позволяет открыть условие задачи из ejudge, проверить решение на примерах, отправить Java-файл и посмотреть отчёт прямо в IntelliJ IDEA. Инструкция рассчитана на плагин **EJavdge 1.2.0**.
+EJavdge позволяет открыть условие задачи из ejudge, проверить решение на примерах, отправить Java-файл и посмотреть отчёт прямо в IntelliJ IDEA. Инструкция рассчитана на плагин **EJavdge 1.2.1 или новее**.
 
 ## 1. Установите плагин
 
 Понадобятся IntelliJ IDEA **2023.3 или новее**, JDK для запуска решений и учётная запись ejudge. Используйте версию Java, указанную преподавателем. Для локальной проверки команда `java` должна быть доступна в `PATH`. В терминале можно проверить её командой `java -version`.
 
-**EJavdge 1.2.0** уже доступен в стабильном канале JetBrains Marketplace. [Страница версии](https://plugins.jetbrains.com/plugin/34759-ejavdge/versions/stable/1238056)
+Устанавливайте **EJavdge** из стабильного канала JetBrains Marketplace. [Страница плагина](https://plugins.jetbrains.com/plugin/34759-ejavdge/)
 
 1. Откройте **Settings → Plugins → Marketplace**, найдите **EJavdge** и нажмите **Install**. Если плагин уже установлен, откройте **Installed → EJavdge** и нажмите **Update**.
 2. Если IntelliJ IDEA предложит перезапуск, перезапустите IDE.
-3. Проверьте, что на вкладке **Installed** указана версия **1.2.0**.
+3. Проверьте, что на вкладке **Installed** указана версия **1.2.1** или новее.
 
-**Запасной вариант.** Скачайте [ZIP версии 1.2.0](https://github.com/F1rrock/ejavdge-intellij/releases/download/v1.2.0/EJavdge-Intellij-1.2.0.zip). В **Settings → Plugins** откройте меню с шестерёнкой, выберите **Install Plugin from Disk** и укажите ZIP целиком. [Установка плагинов в IntelliJ IDEA](https://www.jetbrains.com/help/idea/managing-plugins.html#install_plugin_from_disk)
+**Запасной вариант.** Скачайте [ZIP версии 1.2.1](https://github.com/F1rrock/ejavdge-intellij/releases/download/v1.2.1/EJavdge-Intellij-1.2.1.zip). В **Settings → Plugins** откройте меню с шестерёнкой, выберите **Install Plugin from Disk** и укажите ZIP целиком. [Установка плагинов в IntelliJ IDEA](https://www.jetbrains.com/help/idea/managing-plugins.html#install_plugin_from_disk)
 
 ## 2. Подключитесь к контесту
 
@@ -21,7 +21,7 @@ EJavdge позволяет открыть условие задачи из ejudg
 | Поле | Что ввести |
 | --- | --- |
 | **Base URL** | Имя хоста или IP-адрес. Например, из `https://contest.example.org/new-client` сюда попадёт `contest.example.org`. |
-| **Port** | Порт сервера. Для обычного HTTP это обычно `80`. В версии 1.2.0 HTTPS включается на порту `443` и поддерживается экспериментально. |
+| **Port** | Порт сервера. Для обычного HTTP это обычно `80`. HTTPS включается на порту `443` и поддерживается экспериментально. |
 | **Client path** | Путь к клиенту ejudge вместе с начальным `/`, например `/new-client`. |
 | **Contest ID** | Числовой идентификатор контеста. Если преподаватель прислал ссылку с параметром `contest_id`, возьмите его значение. |
 | **Login** | Ваш логин в ejudge. |
@@ -106,7 +106,7 @@ public class Main {
 
 | Что произошло | Что проверить |
 | --- | --- |
-| В меню **Tools** нет **EJavdge**. | В **Settings → Plugins → Installed** убедитесь, что плагин включён и установлена версия 1.2.0. Перезапустите IDE, если обновление этого требует. |
+| В меню **Tools** нет **EJavdge**. | В **Settings → Plugins → Installed** убедитесь, что плагин включён и установлена версия 1.2.1 или новее. Перезапустите IDE, если обновление этого требует. |
 | Плагин сообщает `Current file is not selected.` | Откройте нужный `.java` и щёлкните внутри редактора перед запуском команды. |
 | Плагин сообщает `Current file is outside the source roots.` | Поместите файл в папку исходников проекта или отметьте нужную папку как **Sources Root**. |
 | Задача или язык не определяются. | Скопируйте короткое имя из **Available Problems**. Проверьте, что строка `// problem: …` начинается с первого символа строки, а `// language: …` соответствует позиции Java в форме отправки, если форма требует выбрать язык. |
@@ -117,6 +117,6 @@ public class Main {
 ## Ссылки
 
 - [EJavdge в JetBrains Marketplace](https://plugins.jetbrains.com/plugin/34759-ejavdge/)
-- [Релиз плагина EJavdge 1.2.0](https://github.com/F1rrock/ejavdge-intellij/releases/tag/v1.2.0)
-- [Документация плагина](https://github.com/F1rrock/ejavdge-intellij/blob/v1.2.0/README.md)
-- [Документация EJavdge о комментариях к решению](https://github.com/F1rrock/ejavdge/blob/v1.0.3/README.md#solution-markers)
+- [Релиз плагина EJavdge 1.2.1](https://github.com/F1rrock/ejavdge-intellij/releases/tag/v1.2.1)
+- [Документация плагина](https://github.com/F1rrock/ejavdge-intellij/blob/v1.2.1/README.md)
+- [Документация EJavdge о комментариях к решению](https://github.com/F1rrock/ejavdge/blob/v1.0.4/README.md#solution-markers)

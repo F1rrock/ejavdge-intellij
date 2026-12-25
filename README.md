@@ -95,7 +95,7 @@ On macOS or Linux:
 
 The installable ZIP archive is written to `build/distributions/`.
 
-The plugin depends on `com.github.F1rrock:ejavdge:v1.0.3`, published to JitPack.
+The plugin depends on `com.github.F1rrock:ejavdge:v1.0.4`, published to JitPack.
 The dependency is resolved automatically on first build.
 
 ## Installation
